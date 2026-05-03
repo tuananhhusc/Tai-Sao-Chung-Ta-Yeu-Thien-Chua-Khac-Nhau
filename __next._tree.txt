@@ -1,0 +1,8 @@
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/chunks/0wom.kph_wfwb.css","style"]
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/media/14e23f9b59180572-s.p.08.c8psu~gif9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/media/2bbe8d2671613f1f-s.p.067x_6k0k23tk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/media/8c2eb9ceedecfc8e-s.p.0oeo8epbafgia.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/media/e1ccd2766b08c828-s.p.0dd-~h-3wf1jt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"Lu_iaJVMW-SiCnF9b5GoI"}

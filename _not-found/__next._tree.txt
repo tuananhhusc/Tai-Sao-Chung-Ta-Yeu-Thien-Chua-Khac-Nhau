@@ -1,0 +1,2 @@
+:HL["/Tai-Sao-Chung-Ta-Yeu-Thien-Chua-Khac-Nhau/_next/static/chunks/0wom.kph_wfwb.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"Lu_iaJVMW-SiCnF9b5GoI"}
