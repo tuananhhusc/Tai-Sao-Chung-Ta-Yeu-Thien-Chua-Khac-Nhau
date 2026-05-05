@@ -12,13 +12,13 @@ export default function Home() {
     <>
       <Header />
 
-      <main className="min-h-screen overflow-x-hidden w-full">
+      <main className="min-h-screen w-full relative">
         {/* Hero Section */}
         <HeroSection title={title} readingTime={readingTime} />
 
         {/* Content Area */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
-          <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 lg:justify-center">
+          <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 lg:justify-center items-stretch">
             {/* Table of Contents Sidebar */}
             <TableOfContents items={toc} />
 

@@ -104,7 +104,7 @@ export default function TableOfContents({ items }: TableOfContentsProps) {
   return (
     <>
       {/* Desktop: Sticky Sidebar */}
-      <aside className="toc-sidebar hidden lg:block w-72 shrink-0">
+      <aside className="toc-sidebar hidden lg:block w-72 shrink-0 h-full">
         <div className="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-4 pb-8">
           {tocContent}
         </div>
