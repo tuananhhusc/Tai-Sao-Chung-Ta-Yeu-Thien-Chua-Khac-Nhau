@@ -30,14 +30,17 @@ export default function TableOfContents({ items }: TableOfContentsProps) {
 
     const observer = new IntersectionObserver(
       (entries) => {
-        // Find the first visible heading
-        const visibleEntries = entries.filter((entry) => entry.isIntersecting);
-        if (visibleEntries.length > 0) {
-          setActiveId(visibleEntries[0].target.id);
-        }
+        // Find the section that is currently most prominent at the top
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveId(entry.target.id);
+          }
+        });
       },
       {
-        rootMargin: "-80px 0px -60% 0px",
+        // Root margin: top is -100px to account for header, 
+        // bottom is -80% to ensure we only activate when heading is in top 20%
+        rootMargin: "-100px 0px -80% 0px",
         threshold: 0,
       }
     );
@@ -104,10 +107,8 @@ export default function TableOfContents({ items }: TableOfContentsProps) {
   return (
     <>
       {/* Desktop: Sticky Sidebar */}
-      <aside className="toc-sidebar hidden lg:block w-72 shrink-0 h-full">
-        <div className="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-4 pb-8">
-          {tocContent}
-        </div>
+      <aside className="toc-sidebar hidden lg:block w-72 shrink-0 sticky top-24 self-start max-h-[calc(100vh-8rem)] overflow-y-auto pr-4 pb-8">
+        {tocContent}
       </aside>
 
       {/* Mobile: FAB + Drawer */}

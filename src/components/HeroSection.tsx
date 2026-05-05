@@ -5,7 +5,7 @@ interface HeroSectionProps {
 
 export default function HeroSection({ title, readingTime }: HeroSectionProps) {
   return (
-    <section className="relative pt-28 pb-16 sm:pt-36 sm:pb-20 overflow-hidden">
+    <section className="relative pt-12 pb-16 sm:pt-16 sm:pb-20 overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0 pointer-events-none">
         {/* Subtle radial gradient */}
